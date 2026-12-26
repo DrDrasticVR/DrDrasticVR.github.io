@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duck World</title>
+<meta name="description" content="Duck World, a free multiplayer VR party game for Meta Quest.">
+<style>body{margin:0} *{box-sizing:border-box}
+
+/* Layout: one readable column, a pond-blue header band, a quick-facts table, then numbered policy sections. */
+:root {
+  --bg: #fbfaf6;
+  --surface: #ffffff;
+  --fg: #1d2a33;
+  --muted: #55636d;
+  --line: #dde3e2;
+  --band: #2f7fb5;
+  --band-fg: #ffffff;
+  --accent: #e6a417;
+  --accent-soft: #fdf1d2;
+  --link: #1f6a9c;
+  --display: "Fredoka", "Trebuchet MS", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121a20; --surface: #18232b; --fg: #e6ecef; --muted: #a2b0b8; --line: #2b3a44;
+    --band: #1d4f72; --band-fg: #f3f8fb; --accent: #f2bb3d; --accent-soft: #2d2714; --link: #7cc0ec;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121a20; --surface: #18232b; --fg: #e6ecef; --muted: #a2b0b8; --line: #2b3a44;
+  --band: #1d4f72; --band-fg: #f3f8fb; --accent: #f2bb3d; --accent-soft: #2d2714; --link: #7cc0ec;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.65; }
+.wrap { max-width: 46rem; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.band { background: var(--band); color: var(--band-fg); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 2.5rem); padding-bottom: 2rem; }
+header .eyebrow { font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; opacity: .85; margin: 0 0 .4rem; }
+h1 { font-family: var(--display); font-weight: 600; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1; margin: 0 0 .75rem; text-wrap: balance; }
+header .meta { margin: 0; font-size: .95rem; opacity: .92; }
+main { padding-block: 2rem 3rem; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 1.45rem; line-height: 1.25; margin: 2.4rem 0 .6rem; text-wrap: balance; }
+h2 .n { color: var(--accent); margin-right: .4rem; font-variant-numeric: tabular-nums; }
+h3 { font-size: 1.02rem; font-weight: 600; margin: 1.4rem 0 .3rem; }
+p, li { max-width: 65ch; }
+ul { padding-left: 1.25rem; margin: .4rem 0 1rem; display: grid; gap: .35rem; }
+a { color: var(--link); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.note { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: .9rem 1rem; border-radius: 0 6px 6px 0; margin: 1.2rem 0; }
+.note p { margin: 0; }
+.table-scroll { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: .93rem; }
+th, td { text-align: left; vertical-align: top; padding: .65rem .8rem; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+.contact { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.1rem; margin: 1rem 0; }
+.contact p { margin: .2rem 0; }
+.contact code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .95rem; user-select: all; }
+footer { border-top: 1px solid var(--line); padding-block: 1.25rem 2rem; color: var(--muted); font-size: .88rem; }
+
+ol { padding-left: 1.5rem; margin: .4rem 0 1rem; display: grid; gap: .35rem; }
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <p class="eyebrow">Duck World · Meta Quest</p>
+    <h1>Duck World</h1>
+    <p class="meta">A free multiplayer VR party game</p>
+  </div>
+</header>
+<main class="wrap">
+  <p><a href="terms/">Terms of Service</a></p>
+  <p><a href="privacy/">Privacy Policy</a></p>
+</main>
+<footer>
+  <div class="wrap">© 2026 A Drastic Game LLC. All rights reserved.</div>
+</footer>
+</body>
+</html>
